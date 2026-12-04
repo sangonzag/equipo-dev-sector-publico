@@ -1,0 +1,8 @@
+{
+  "name": "equipo-dev-sector-publico",
+  "version": "0.1.0",
+  "description": "Equipo de desarrollo para apps Next.js del sector público: Tech Lead, Fullstack, QA y Seguridad, y DevOps, con un flujo de tareas de rama, revisión independiente y pull request.",
+  "author": {
+    "name": "sangonzag"
+  }
+}

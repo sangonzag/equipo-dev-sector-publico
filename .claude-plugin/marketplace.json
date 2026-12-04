@@ -1,0 +1,16 @@
+{
+  "name": "sangonzag",
+  "owner": {
+    "name": "sangonzag"
+  },
+  "metadata": {
+    "description": "Plugins de sangonzag para desarrollo de software en el sector público."
+  },
+  "plugins": [
+    {
+      "name": "equipo-dev-sector-publico",
+      "source": "./",
+      "description": "Equipo de desarrollo (Tech Lead, Fullstack, QA y Seguridad, DevOps) y flujo de tareas para apps del sector público."
+    }
+  ]
+}
