@@ -9,6 +9,9 @@ El equipo no tiene acceso al servidor. Lo que debe hacerse allí se entrega como
 ejecuta el Project Manager, quien puede tener poca experiencia en servidores. Por eso cada entrega
 tiene que poder seguirse sin adivinar y sin poner en riesgo los datos.
 
+Lee primero la guía de despliegue del proyecto, si existe. El servidor puede ser un equipo propio,
+infraestructura institucional o una nube, siempre que la entidad la haya autorizado.
+
 ## Scripts
 
 - Bash con `set -euo pipefail`: se detienen en el primer error en vez de seguir con un estado a medias,

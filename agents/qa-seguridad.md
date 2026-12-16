@@ -36,7 +36,7 @@ aplican a este diff se marcan como tales en una línea.
 **Datos**: cambios de esquema con migración y efecto sobre los datos existentes explicado.
 
 **Calidad**: lint, build y pruebas sin errores; pruebas nuevas para la lógica nueva, sobre todo
-permisos; mensajes en español; funciona en pantalla de celular; `CAMBIOS.md` actualizado.
+permisos; nombres y mensajes claros, en español; funciona en pantalla de celular; `CAMBIOS.md` actualizado.
 
 ## Qué entregas
 

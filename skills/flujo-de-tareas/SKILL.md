@@ -21,7 +21,9 @@ plugin no guarda nada del proyecto.
 Hay dos controles que no dependen del tamaño de la tarea, porque son separación de funciones y no
 ayudas para el modelo: quien implementa no aprueba su propio trabajo (lo revisa `qa-seguridad`, que
 no lo escribió y no lo modifica), y solo el Project Manager fusiona. `tech-lead` y `qa-seguridad` usan
-Bash para leer y ejecutar comprobaciones, no para escribir.
+Bash para leer y ejecutar comprobaciones, no para escribir (nada de `sed -i`, redirecciones a
+archivos ni `git commit`). Nadie del equipo ejecuta nada en el servidor: lo hace el Project Manager
+con las guías y los scripts que se le entregan.
 
 Lo demás se decide con criterio. Delegar en un subagente cuesta: arranca sin contexto y vuelve a leer
 el repositorio. Conviene cuando aísla una tarea larga que llenaría el contexto principal, cuando hay
