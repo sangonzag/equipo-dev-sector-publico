@@ -10,7 +10,7 @@
     {
       "name": "equipo-dev-sector-publico",
       "source": "./",
-      "description": "Equipo de desarrollo (Tech Lead, Fullstack, QA y Seguridad, DevOps) y flujo de tareas para apps del sector público."
+      "description": "Equipo de desarrollo (QA y Seguridad, Tech Lead, Desarrollo) y flujo de tareas para apps del sector público."
     }
   ]
 }
